@@ -1,0 +1,65 @@
+{
+  "users": [
+    {
+      "id": "1754999189600",
+      "username": "",
+      "password": "$2b$10$tHaJyXoQIxxLNZBTwHngvOkYBGf8uQy37xy1KcYs4/MGPZCD0Vw.2"
+    },
+    {
+      "id": "1754999296566",
+      "username": "123@123",
+      "password": "$2b$10$B7Wf2f5ju00eY9Haalou3OWQVT87p5w75njo2tjJzf1zM4IvwKfsO",
+      "setting": {
+        "JenkinsUrl": "http://192.168.0.2:8080",
+        "JenkinsUser": "ksh",
+        "JenkinsApiToken": "113d83f173076cdb42d5c26a73f002c569",
+        "SonarQubeUrl": "http://100.119.44.118:32000",
+        "SonarQubeApiToken": "squ_d79489398edc359f1f418f8c26754cdc5a024228",
+        "JMeterUrl": "",
+        "JMeterApiToken": "",
+        "Timeout": 15000
+      }
+    },
+    {
+      "id": "1754999680737",
+      "username": "3@3",
+      "password": "$2b$10$WRpg1reGNAorIMQE/dU82.l8WmYtD0PUb6QUmKgsqsgPoRSK.fyh6"
+    },
+    {
+      "id": "1756960565156",
+      "username": "test@test.com",
+      "password": "$2b$10$hoxKkWM2kQSfAa4xy6vyr.UTEiZ.i.rG1wDaT7xz80kFQZuhhxdTu"
+    },
+    {
+      "id": "1761017840334",
+      "username": "nam@nam",
+      "password": "$2b$10$nfbZVMD0wVd73Y1GGGoKbOzmiPYBEVFYvUv1NUuCPV7nM/VSyCinK",
+      "setting": {
+        "JenkinsUrl": "http://172.23.128.1:8080",
+        "JenkinsUser": "admin",
+        "JenkinsApiToken": "117e61fdfc07f1f1a2aad35cf5d198a143",
+        "SonarQubeUrl": "http://172.23.128.1:9000",
+        "SonarQubeApiToken": "squ_2bd50cced15103b390a1f528ad8a85d05ee8a636",
+        "JMeterUrl": "",
+        "JMeterApiToken": "",
+        "Timeout": 15000
+      }
+    }
+  ],
+  "refreshTokens": [
+    {
+      "id": "test@test.com",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjE3NTY5NjA1NjUxNTYiLCJpYXQiOjE3NTcwNjM5NjcsImV4cCI6MTc1NzY2ODc2N30.GBmQ9AJYyJ9iS3213t7IQMMOzS9uXhSSTtsuYWrbjjM"
+    },
+    {
+      "id": "1761017840334",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjE3NjEwMTc4NDAzMzQiLCJpYXQiOjE3NjEwMTc4NDMsImV4cCI6MTc2MTYyMjY0M30.O7xDo3ays_ISi1_chiikWGbursJznJQwnLoGNVl96eQ",
+      "createdAt": 1761017843558
+    },
+    {
+      "id": "1754999296566",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjE3NTQ5OTkyOTY1NjYiLCJpYXQiOjE3NjE2NTc2OTYsImV4cCI6MTc2MjI2MjQ5Nn0.6bDqlBzUtQF5u9JQn6pdIci3WpzS2g9XYsw4tjPH5BE",
+      "createdAt": 1761657696234
+    }
+  ]
+}
